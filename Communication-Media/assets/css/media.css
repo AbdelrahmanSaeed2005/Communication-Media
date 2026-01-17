@@ -1,0 +1,218 @@
+/* استيراد خط Cairo للمظهر العصري */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+:root {
+    --primary: #990000;      /* Crimson Red */
+    --primary-dark: #660000;
+    --accent: #d4af37;       
+    --light: #f8f9fa;
+    --white: #ffffff;
+    --glass: rgba(255, 255, 255, 0.9);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0; padding: 0; box-sizing: border-box;
+    font-family: 'Cairo', 'Segoe UI', sans-serif;
+}
+
+body { 
+    line-height: 1.7; 
+    color: #444; 
+    background-color: var(--light); 
+}
+
+/* هيدر عصري شفاف */
+header { 
+    background: var(--primary);
+    padding: 1.2rem 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+nav { display: flex; justify-content: space-between; align-items: center; }
+
+.logo { 
+    color: var(--white); 
+    font-size: 1.6rem; 
+    font-weight: 700; 
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+nav ul { display: flex; list-style: none; align-items: center; }
+
+nav ul li { margin-left: 25px; }
+
+nav ul li a { 
+    color: rgba(255,255,255,0.85); 
+    text-decoration: none; 
+    font-weight: 600; 
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+nav ul li a:hover { 
+    color: var(--white);
+    background: rgba(255,255,255,0.1);
+}
+
+/* Hero Section حديث بتدرج لوني */
+.hero {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    height: 280px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    color: var(--white); 
+    text-align: center;
+    clip-path: ellipse(150% 100% at 50% 0%); /* انحناء عصري في الأسفل */
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+/* حاوية المحتوى */
+.container { padding: 4rem 10%; min-height: 60vh; }
+
+/* Grid متطور */
+.grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+    gap: 2.5rem; 
+}
+
+/* كروت عصرية (Modern Cards) */
+.card { 
+    border-radius: 20px; 
+    border: none;
+    background: var(--white); 
+    box-shadow: var(--shadow);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    overflow: hidden;
+}
+
+.card:hover { 
+    transform: translateY(-12px); 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.card img { 
+    width: 100%; 
+    height: 220px; 
+    object-fit: cover; 
+    transition: 0.5s;
+}
+
+.card:hover img { transform: scale(1.1); }
+
+.card-body { padding: 2rem; }
+
+.card-body h3 { 
+    margin-bottom: 12px; 
+    color: var(--primary);
+    font-size: 1.4rem;
+}
+
+.event-tag { 
+    background: var(--accent); 
+    color: var(--primary-dark); 
+    padding: 5px 15px; 
+    border-radius: 50px; /* شكل كبسولة */
+    font-size: 0.75rem; 
+    font-weight: 700;
+    display: inline-block; 
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+/* معرض صور مودرن */
+.gallery-grid img { 
+    width: 100%; 
+    height: 280px; 
+    object-fit: cover; 
+    border-radius: 18px; 
+    cursor: pointer; 
+    transition: 0.4s ease;
+    box-shadow: var(--shadow);
+}
+
+.gallery-grid img:hover { 
+    transform: scale(1.05); 
+    filter: saturate(1.2);
+}
+
+/* فورم احترافي */
+.contact-form { 
+    background: var(--white);
+    padding: 3rem; 
+    border-radius: 25px; 
+    box-shadow: var(--shadow);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.contact-form input, .contact-form textarea { 
+    padding: 15px 20px; 
+    border: 2px solid #eee; 
+    border-radius: 12px; 
+    width: 100%; 
+    font-size: 0.95rem;
+    transition: 0.3s;
+    background: #fafafa;
+}
+
+.contact-form input:focus, .contact-form textarea:focus {
+    border-color: var(--primary);
+    background: var(--white);
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(153, 0, 0, 0.1);
+}
+
+.btn { 
+    background: var(--primary); 
+    color: white; 
+    padding: 15px 30px; 
+    border: none; 
+    cursor: pointer; 
+    border-radius: 12px; 
+    transition: 0.3s; 
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
+
+.btn:hover { 
+    background: var(--primary-dark); 
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(153, 0, 0, 0.3);
+}
+
+/* فوتر هادئ */
+footer { 
+    background: #1a1a1a; 
+    color: rgba(255,255,255,0.6); 
+    text-align: center; 
+    padding: 3rem; 
+    font-size: 0.9rem;
+}
+
+/* Lightbox متطور */
+#lightbox { 
+    position: fixed; top:0; left:0; width:100%; height:100%; 
+    background: rgba(0,0,0,0.95); 
+    backdrop-filter: blur(10px); /* تأثير زجاجي خلفي */
+    display:none; justify-content:center; align-items:center; z-index:9999; 
+}
+#lightbox img { 
+    max-width: 85%; 
+    max-height: 85%; 
+    border-radius: 20px;
+    box-shadow: 0 0 50px rgba(0,0,0,0.5);
+}
